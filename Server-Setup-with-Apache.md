@@ -12,3 +12,5 @@ This page assumes that python 3.7 is already installed on the machine.
 1. Copy the app data their respective locations:
    1. `sudo mv frontend /var/www/frontend`. Make sure to run this command in the right directory.
    1. `sudo mv frontend.conf /etc/apache2/frontend.conf`
+1. Enable the page for apache:
+   1. `sudo a2ensite frontend`
